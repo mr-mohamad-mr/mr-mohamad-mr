@@ -2,12 +2,7 @@
 
 **Full-Stack Developer | Web, Mobile, AI/ML, Automation & Web3** 🇬🇧
 
-I'm a freelance full-stack developer based in England, UK, with around five years in software development, including 2–3 years of commercial client work. I design and build complete products — from landing pages and WordPress sites to APIs, automation pipelines and AI integrations. I build and ship complete, tested projects end to end.
-
-## 💼 Commercial work
-
-- **OpsFlow** — Internal operations panel for a distribution & sales business (Next.js, TypeScript, PostgreSQL): replaced manual processes and Excel files with one central system for orders, inventory, users and reporting.
-- Also delivered for clients: **StockPilot** (inventory & warehouse), **ClientHub** (CRM), **BookFlow** (booking & scheduling), **CommerceSync** (e-commerce management), **FieldOps** (workforce & task management), **InvoiceCore** (billing & financial), **SecureWatch** (security monitoring), **DataBridge** (enterprise data integration).
+I'm a freelance full-stack developer based in England, UK. I design and build complete products — from landing pages and WordPress sites to APIs, automation pipelines and AI integrations. I build and ship complete, tested projects end to end.
 
 ## 🛠️ Tech stack
 
