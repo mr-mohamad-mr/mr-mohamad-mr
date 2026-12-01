@@ -18,6 +18,7 @@ I'm a freelance full-stack developer based in England, UK. I design and build co
 - **[web3-escrow-dapp](https://github.com/mr-mohamad-mr/web3-escrow-dapp)** — Milestone-based freelance escrow on Ethereum: Solidity contracts with disputes, deadline refunds and pull payouts, 39 Hardhat tests, ethers v6 CLI, React frontend and a one-command Docker demo (local chain only).
 - **[ai-code-review-bot](https://github.com/mr-mohamad-mr/ai-code-review-bot)** — GitHub App that reviews pull requests: webhook receiver, exact diff parser, pluggable review core (offline rules or any OpenAI-compatible LLM, incl. local Ollama), inline comments with suggested fixes, check runs, per-repo config, dashboard, 199 tests and Docker.
 - **[scrape-platform](https://github.com/mr-mohamad-mr/scrape-platform)** — Distributed scraping platform: durable SQLite job queue with leases and retries, parallel async workers, cron/interval scheduler, proxy rotation, results API, live monitoring dashboard, 128 pytest + 13 JS tests and Docker.
+- **[headless-commerce](https://github.com/mr-mohamad-mr/headless-commerce)** — Headless e-commerce backend in TypeScript: catalogue, carts, Stripe test-mode checkout with signed idempotent webhooks, inventory reservation, orders, admin API and dashboard, reference storefront, 151 tests and Docker.
 
 ## 📊 GitHub stats
 
