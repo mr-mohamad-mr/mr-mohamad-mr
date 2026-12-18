@@ -20,6 +20,7 @@ I'm a freelance full-stack developer. I design and build complete products — f
 - **[scrape-platform](https://github.com/mr-mohamad-mr/scrape-platform)** — Distributed scraping platform: durable SQLite job queue with leases and retries, parallel async workers, cron/interval scheduler, proxy rotation, results API, live monitoring dashboard, 128 pytest + 13 JS tests and Docker.
 - **[headless-commerce](https://github.com/mr-mohamad-mr/headless-commerce)** — Headless e-commerce backend in TypeScript: catalogue, carts, Stripe test-mode checkout with signed idempotent webhooks, inventory reservation, orders, admin API and dashboard, reference storefront, 151 tests and Docker.
 - **[fieldbook-mobile](https://github.com/mr-mohamad-mr/fieldbook-mobile)** — Offline-first Flutter app for appointment and field-service businesses: booking calendar, customers, job status flow, local SQLite with an outbox, and a FastAPI sync backend with idempotent pushes and conflict logging. 187 pytest + 125 Dart core + 41 Flutter tests, CI-verified, with Docker.
+- **[wp-shield-speed](https://github.com/mr-mohamad-mr/wp-shield-speed)** — WordPress security and speed plugin: 22 checks with a score and grade, reversible one-click fixes, on-disk page cache, scheduled scans with history and diffs, admin dashboard, WP-CLI and REST, 296 unit + 69 integration tests, CI on PHP 8.1–8.3 and Docker.
 
 ## 📊 GitHub stats
 
