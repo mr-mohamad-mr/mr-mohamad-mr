@@ -33,6 +33,7 @@ I'm a freelance full-stack developer. I design and build complete products — f
 - Hashnode: [mamadmirza.hashnode.dev](https://mamadmirza.hashnode.dev)
 - YouTube: [@MamadMirzaDev](https://www.youtube.com/@MamadMirzaDev)
 - Instagram: [@mamad_mirza_dev](https://www.instagram.com/mamad_mirza_dev)
+- Telegram: [@MamadMirzaDev](https://t.me/MamadMirzaDev)
 
 ## 🤝 Work with me
 
